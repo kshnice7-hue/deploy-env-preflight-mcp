@@ -1,0 +1,12 @@
+{
+  "name": "deploy-env-preflight-mcp",
+  "version": "0.1.0",
+  "description": "Deploy env preflight MCP server + Claude Code plugin + CLI. Diff env vars code actually reads against .env.example, flag public-prefixed secrets (NEXT_PUBLIC_/VITE_), build-time vs runtime vars, and generate a commit-safe .env.example plus a zero-dependency boot validator. Values are never echoed. Zero dependencies, no API key.",
+  "bin": { "deploy-env-preflight": "bin/deploy-env-preflight.js" },
+  "main": "src/lib.js",
+  "files": ["bin", "src", "skills", ".claude-plugin", ".mcp.json", "glama.json", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/lib.test.js", "start": "node bin/deploy-env-preflight.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "mcp-server", "claude-code", "plugin", "env", "dotenv", "deploy", "vercel", "nextjs", "secrets", "preflight"],
+  "license": "MIT"
+}

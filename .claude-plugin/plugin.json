@@ -1,0 +1,8 @@
+{
+  "name": "deploy-env-preflight",
+  "version": "0.1.0",
+  "description": "Check a deploy's environment variables before they break production: drift, exposed secrets, missing required vars, host checklist.",
+  "author": { "name": "kshnice7-hue" },
+  "license": "MIT",
+  "keywords": ["mcp", "env", "dotenv", "deploy", "secrets", "nextjs", "vercel"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "deploy-env-preflight-marketplace",
+  "owner": { "name": "kshnice7-hue" },
+  "plugins": [
+    {
+      "name": "deploy-env-preflight",
+      "source": "./",
+      "description": "Deploy env preflight: code-vs-.env.example drift, public-prefixed secrets, build-time vs runtime vars, generated validator."
+    }
+  ]
+}
